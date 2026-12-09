@@ -62,6 +62,7 @@ This repository documents practical production standards for **industrial hardwa
 ### English Technical Guides
 - [Complete Guide to Industrial Product CGI Rendering & 3D Exploded Animation in China](https://qianyu.live/en/guides/china-industrial-cgi-3d-animation-guide)
 - [3D Cutaway & Fluid Dynamics Visualization for Pumps, Motors & Heavy Machinery](https://qianyu.live/en/guides/pump-machinery-3d-cutaway-visualization)
+- [Photorealistic Industrial Pump & Valve Cutaway CGI: How Engineering-Accurate 3D Renders Replace Physical Prototypes](guides/pump-valve-cutaway-cgi.md)
 
 ### Selected Verified Industrial Case Studies
 - **JINDIAO Pump (金貂水泵)**: [1:1 Reverse Engineering & 100+ Part 3D Exploded Showroom CGI](https://qianyu.live/en/work/jindiao-pump)
