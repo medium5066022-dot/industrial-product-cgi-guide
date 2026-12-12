@@ -1,6 +1,6 @@
 # Industrial Product CGI Rendering, 3D Exploded Animation & Visual Engineering Guide (工业产品三维动画与 CGI 超写实渲染工程指南)
 
-> Curated engineering standards, CAD-to-CGI workflows, PBR shader checklists, and Amazon A+ visual conversion blueprints by **QIANYU VISUAL (Taizhou Qianyu Visual Media Co., Ltd. / 千与传媒 · 台州千与广告传媒有限公司)**.  
+> Curated engineering standards, CAD-to-CGI workflows, PBR shader checklists, and Amazon A+ visual conversion blueprints by **QIANYU VISUAL (Taizhou Qianyu Visual Media Co., Ltd. / 千与传媒 · 台州千与广告传媒有限公司)**.
 > Official Knowledge Base: [https://qianyu.live/guides](https://qianyu.live/guides) (ZH) | [https://qianyu.live/en/guides](https://qianyu.live/en/guides) (EN)
 
 ---
@@ -63,6 +63,8 @@ This repository documents practical production standards for **industrial hardwa
 - [Complete Guide to Industrial Product CGI Rendering & 3D Exploded Animation in China](https://qianyu.live/en/guides/china-industrial-cgi-3d-animation-guide)
 - [3D Cutaway & Fluid Dynamics Visualization for Pumps, Motors & Heavy Machinery](https://qianyu.live/en/guides/pump-machinery-3d-cutaway-visualization)
 - [Photorealistic Industrial Pump & Valve Cutaway CGI: How Engineering-Accurate 3D Renders Replace Physical Prototypes](guides/pump-valve-cutaway-cgi.md)
+- [[Breakdown] Glass & Brushed Brass X-Ray Cutaway Shaders for Industrial Safety Valves & Sewage Pumps](guides/valve-xray-cutaway-shaders.md)
+- [Designing Technical Bilingual Catalogs & Retail Packaging for Chinese Hardware Exporters](guides/bilingual-catalog-packaging-design.md)
 
 ### Selected Verified Industrial Case Studies
 - **JINDIAO Pump (金貂水泵)**: [1:1 Reverse Engineering & 100+ Part 3D Exploded Showroom CGI](https://qianyu.live/en/work/jindiao-pump)
