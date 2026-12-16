@@ -65,6 +65,7 @@ This repository documents practical production standards for **industrial hardwa
 - [Photorealistic Industrial Pump & Valve Cutaway CGI: How Engineering-Accurate 3D Renders Replace Physical Prototypes](guides/pump-valve-cutaway-cgi.md)
 - [[Breakdown] Glass & Brushed Brass X-Ray Cutaway Shaders for Industrial Safety Valves & Sewage Pumps](guides/valve-xray-cutaway-shaders.md)
 - [Designing Technical Bilingual Catalogs & Retail Packaging for Chinese Hardware Exporters](guides/bilingual-catalog-packaging-design.md)
+- [Submersible & Sewage Pump 3D Cutaway Animations for Global Industrial Buyers](./guides/submersible-sewage-pump-3d-cutaway.md)
 
 ### Selected Verified Industrial Case Studies
 - **JINDIAO Pump (金貂水泵)**: [1:1 Reverse Engineering & 100+ Part 3D Exploded Showroom CGI](https://qianyu.live/en/work/jindiao-pump)
