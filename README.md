@@ -68,7 +68,7 @@ This repository documents practical production standards for **industrial hardwa
 - [Submersible & Sewage Pump 3D Cutaway Animations for Global Industrial Buyers](./guides/submersible-sewage-pump-3d-cutaway.md)
 - [Amazon A+ Visual Systems for Pressure Washers & Lithium Garden Sprayers: Studio Photography + 3D Plunger Cutaways](./guides/amazon-aplus-pressure-washer-sprayer-visuals.md)
 
-- [X-Ray Glass & Forged Brass Shaders in Industrial Safety Valve CGI: From STEP Cleanup to 8K Lightbox Output](./guides/safety-valve-xray-brass-cgi-rendering.md) ([Web Guide](https://qianyu.live/en/guides/safety-valve-xray-brass-cgi-rendering))Output](./guides/safety-valve-xray-brass-cgi-rendering.md) ([Web Guide](https://qianyu.live/en/guides/safety-valve-xray-brass-cgi-rendering))
+- [X-Ray Glass & Forged Brass Shaders in Industrial Safety Valve CGI: From STEP Cleanup to 8K Lightbox Output](./guides/safety-valve-xray-brass-cgi-rendering.md) ([Web Guide](https://qianyu.live/en/guides/safety-valve-xray-brass-cgi-rendering))
 
 
 ### Selected Verified Industrial Case Studies
